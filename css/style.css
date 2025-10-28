@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.head h4 {
+  margin-bottom: 0;
+}
+
+.main {
+  background: #ddd;
+  min-height: 490px;
+  border-right: 2px solid #198754;
+  border-left: 2px solid #198754;
+}
+
+.table thead tr th {
+  padding: 2px;
+}
+
+.main .main_content {
+  padding: 10px;
+}
+.time-section {
+  border-top: 1px dashed purple;
+  border-bottom: 1px dashed purple;
+  margin-bottom: 10px;
+}
+.time-section h5 {
+  margin-bottom: 0;
+  font-size: 20px;
+  font-style: italic;
+  color: purple;
+}
+.time-section .time {
+  font-family: Monotype Corsiva;
+  font-weight: bold;
+  color: purple;
+  font-size: 18px;
+}
+.footer p {
+  margin-bottom: 0;
+}
+.footer h4 {
+  margin-bottom: 0;
+}
